@@ -1,0 +1,207 @@
+:root {
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #18202f;
+  background: #eef3f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.task-manager {
+  width: min(100%, 680px);
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #d8e0ea;
+  border-radius: 8px;
+  box-shadow: 0 16px 40px rgba(24, 32, 47, 0.12);
+}
+
+.app-header {
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #1f7a6d;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.05;
+}
+
+.subtitle {
+  margin: 12px 0 0;
+  color: #5b6678;
+}
+
+.task-form {
+  display: grid;
+  gap: 10px;
+}
+
+.task-form label {
+  font-weight: 700;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.task-form input:focus {
+  border-color: #1f7a6d;
+  outline: 3px solid rgba(31, 122, 109, 0.18);
+}
+
+.task-form button,
+.delete-button {
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.task-form button {
+  padding: 12px 18px;
+  color: #ffffff;
+  background: #1f7a6d;
+}
+
+.task-form button:hover {
+  background: #17665c;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 24px 0;
+  padding: 14px 16px;
+  background: #f7fafc;
+  border: 1px solid #d8e0ea;
+  border-radius: 8px;
+}
+
+.stats p {
+  margin: 0;
+  color: #4b5565;
+}
+
+.stats strong {
+  color: #18202f;
+}
+
+.task-list {
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px;
+  background: #ffffff;
+  border: 1px solid #d8e0ea;
+  border-radius: 8px;
+}
+
+.task-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.task-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: #1f7a6d;
+}
+
+.task-check span {
+  overflow-wrap: anywhere;
+}
+
+.task-item.completed .task-check span {
+  color: #6b7280;
+  text-decoration: line-through;
+}
+
+.delete-button {
+  flex: 0 0 auto;
+  padding: 9px 12px;
+  color: #9f1239;
+  background: #ffe4e6;
+}
+
+.delete-button:hover {
+  background: #fecdd3;
+}
+
+.empty-message {
+  margin: 0;
+  padding: 18px;
+  color: #5b6678;
+  text-align: center;
+  background: #f7fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+}
+
+@media (max-width: 560px) {
+  .task-manager {
+    padding: 22px;
+  }
+
+  .form-row,
+  .stats,
+  .task-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .task-form button,
+  .delete-button {
+    width: 100%;
+  }
+}
