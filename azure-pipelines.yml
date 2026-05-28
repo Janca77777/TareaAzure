@@ -5,8 +5,11 @@ pool:
   vmImage: ubuntu-latest
 
 steps:
-- script: echo "Iniciando pipeline"
-  displayName: 'Inicio'
+- script: echo "Inicio"
 
-- script: npm run build
-  displayName: 'Provocar Error'
+# DESCOMENTA ESTO PARA PROVOCAR ERROR
+# - script: npm run build
+#   displayName: 'Provocar Error'
+
+- script: echo "Pipeline OK"
+  displayName: 'Correcto'
