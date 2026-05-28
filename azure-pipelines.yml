@@ -8,8 +8,8 @@ steps:
 - script: echo "Inicio"
 
 # DESCOMENTA ESTO PARA PROVOCAR ERROR
-# - script: npm run build
-#   displayName: 'Provocar Error'
+- script: npm run build
+  displayName: 'Provocar Error'
 
 - script: echo "Pipeline OK"
   displayName: 'Correcto'
